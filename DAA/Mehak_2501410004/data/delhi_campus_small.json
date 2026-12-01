@@ -1,0 +1,39 @@
+{
+  "name": "South Delhi Campus Express (Small Traceable)",
+  "depot": "Central_Hub",
+  "capacity": 18,
+  "graph": {
+    "directed": false,
+    "nodes": [
+      {"id": "Central_Hub", "coord": [0.0, 0.0]},
+      {"id": "IIT_Gate", "coord": [3.5, 4.0]},
+      {"id": "Hauz_Khas", "coord": [5.5, 7.5]},
+      {"id": "Malviya_Nagar", "coord": [6.0, 2.0]},
+      {"id": "Saket", "coord": [8.5, 0.5]},
+      {"id": "Lajpat_Nagar", "coord": [10.0, 8.0]},
+      {"id": "Nehru_Place", "coord": [11.5, 4.0]}
+    ],
+    "edges": [
+      {"u": "Central_Hub", "v": "IIT_Gate", "weight": 4.5},
+      {"u": "Central_Hub", "v": "Malviya_Nagar", "weight": 6.0},
+      {"u": "IIT_Gate", "v": "Hauz_Khas", "weight": 3.5},
+      {"u": "IIT_Gate", "v": "Malviya_Nagar", "weight": 3.2},
+      {"u": "Hauz_Khas", "v": "Lajpat_Nagar", "weight": 4.8},
+      {"u": "Malviya_Nagar", "v": "Saket", "weight": 2.8},
+      {"u": "Malviya_Nagar", "v": "Nehru_Place", "weight": 5.5},
+      {"u": "Saket", "v": "Nehru_Place", "weight": 4.6},
+      {"u": "Lajpat_Nagar", "v": "Nehru_Place", "weight": 4.2},
+      {"u": "Hauz_Khas", "v": "Nehru_Place", "weight": 6.4}
+    ]
+  },
+  "parcels": [
+    {"parcel_id": "S01", "destination": "IIT_Gate", "weight": 6, "value": 72, "deadline": 2, "priority": 1, "description": "Biometric Scanner"},
+    {"parcel_id": "S02", "destination": "Hauz_Khas", "weight": 10, "value": 105, "deadline": 3, "priority": 1, "description": "Studio Audio Interface"},
+    {"parcel_id": "S03", "destination": "Saket", "weight": 9, "value": 92, "deadline": 2, "priority": 1, "description": "Diagnostic Reagents"},
+    {"parcel_id": "S04", "destination": "Nehru_Place", "weight": 9, "value": 90, "deadline": 4, "priority": 2, "description": "Enterprise SSD Array"},
+    {"parcel_id": "S05", "destination": "Malviya_Nagar", "weight": 4, "value": 36, "deadline": 3, "priority": 2, "description": "Pharmacy Cold Pack"},
+    {"parcel_id": "S06", "destination": "Lajpat_Nagar", "weight": 5, "value": 44, "deadline": 5, "priority": 3, "description": "Boutique Apparel"},
+    {"parcel_id": "S07", "destination": "Hauz_Khas", "weight": 3, "value": 24, "deadline": 6, "priority": 3, "description": "University Textbooks"},
+    {"parcel_id": "S08", "destination": "Saket", "weight": 7, "value": 52, "deadline": 7, "priority": 4, "description": "Office Toners"}
+  ]
+}

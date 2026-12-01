@@ -1,0 +1,81 @@
+================================================================================
+MINI-COURIER PLANNER — EXECUTION TRACE (Mehak | Roll No: 2501410004)
+Scenario: South Delhi Campus Express (Small Traceable) | Hub: Central_Hub | Capacity: 18 kg
+Sorting: bottom_up_merge | Routing: nearest_neighbor
+================================================================================
+
+--- Phase 2A: Prioritized Shipments (Deadline & Urgency) (8) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S01    IIT_Gate           2h    1       6     72  12.00 Biometric Scanner
+S03    Saket              2h    1       9     92  10.22 Diagnostic Reagents
+S02    Hauz_Khas          3h    1      10    105  10.50 Studio Audio Interface
+S05    Malviya_Nagar      3h    2       4     36   9.00 Pharmacy Cold Pack
+S04    Nehru_Place        4h    2       9     90  10.00 Enterprise SSD Array
+S06    Lajpat_Nagar       5h    3       5     44   8.80 Boutique Apparel
+S07    Hauz_Khas          6h    3       3     24   8.00 University Textbooks
+S08    Saket              7h    4       7     52   7.43 Office Toners
+
+--- Phase 2B: 0/1 Knapsack DP Matrix (rows: items 0..n, cols: capacity 0..W) ---
+Shipment    |   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18
+-----------------------------------------------------------------------------------------
+0 (empty)   |   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+S01(w=6)    |   0   0   0   0   0   0  72  72  72  72  72  72  72  72  72  72  72  72  72
+S03(w=9)    |   0   0   0   0   0   0  72  72  72  92  92  92  92  92  92 164 164 164 164
+S02(w=10)   |   0   0   0   0   0   0  72  72  72  92 105 105 105 105 105 164 177 177 177
+S05(w=4)    |   0   0   0   0  36  36  72  72  72  92 108 108 108 128 141 164 177 177 177
+S04(w=9)    |   0   0   0   0  36  36  72  72  72  92 108 108 108 128 141 164 177 177 182
+S06(w=5)    |   0   0   0   0  36  44  72  72  72  92 108 116 116 128 141 164 177 177 182
+S07(w=3)    |   0   0   0  24  36  44  72  72  72  96 108 116 116 132 141 164 177 177 188
+S08(w=7)    |   0   0   0  24  36  44  72  72  72  96 108 116 116 132 141 164 177 177 188
+
+--- Phase 2B: Loaded Shipments (Optimal 0/1 Knapsack DP) (3) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S01    IIT_Gate           2h    1       6     72  12.00 Biometric Scanner
+S03    Saket              2h    1       9     92  10.22 Diagnostic Reagents
+S07    Hauz_Khas          6h    3       3     24   8.00 University Textbooks
+
+--- Postponed Shipments (Next Dispatch) (5) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S02    Hauz_Khas          3h    1      10    105  10.50 Studio Audio Interface
+S05    Malviya_Nagar      3h    2       4     36   9.00 Pharmacy Cold Pack
+S04    Nehru_Place        4h    2       9     90  10.00 Enterprise SSD Array
+S06    Lajpat_Nagar       5h    3       5     44   8.80 Boutique Apparel
+S08    Saket              7h    4       7     52   7.43 Office Toners
+
+Load Summary: 18/18 kg (100.00% utilized) | Total Value = 188
+Greedy V/W Baseline : 2 items, 16/18 kg, Value = 177 (DP gain = +11)
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+From \ To     Central_Hub     IIT_Gate        Saket    Hauz_Khas
+-----------------------------------------------------------------
+Central_Hub          0.00         4.50         8.80         8.00
+IIT_Gate             4.50         0.00         6.00         3.50
+Saket                8.80         6.00         0.00         9.50
+Hauz_Khas            8.00         3.50         9.50         0.00
+
+--- Phase 3B: Delivery Route Sequence ---
+Stop Order    : Central_Hub -> IIT_Gate -> Hauz_Khas -> Saket -> Central_Hub
+Road Traversal: Central_Hub -> IIT_Gate -> Hauz_Khas -> IIT_Gate -> Malviya_Nagar -> Saket -> Malviya_Nagar -> Central_Hub
+
+Segment Breakdown:
+  Leg 01: Central_Hub -> IIT_Gate | 4.50 km | Path: Central_Hub -> IIT_Gate
+  Leg 02: IIT_Gate -> Hauz_Khas | 3.50 km | Path: IIT_Gate -> Hauz_Khas
+  Leg 03: Hauz_Khas -> Saket | 9.50 km | Path: Hauz_Khas -> IIT_Gate -> Malviya_Nagar -> Saket
+  Leg 04: Saket -> Central_Hub | 8.80 km | Path: Saket -> Malviya_Nagar -> Central_Hub
+
+Total Route Distance: 26.30 km
+
+--- Phase 4: Route Quality Comparison ---
+Nearest-Neighbor TSP : 26.30 km
+NN + 2-Opt Refined   : 26.30 km (Central_Hub -> IIT_Gate -> Hauz_Khas -> Saket -> Central_Hub)
+Held-Karp Exact TSP  : 26.30 km (Central_Hub -> Saket -> IIT_Gate -> Hauz_Khas -> Central_Hub) [NN/Exact = 1.000x]
+
+--- Phase 4: Stage Execution Timings ---
+  Sorting (bottom_up_merge):   0.0112 ms
+  0/1 Knapsack DP          :   0.0110 ms
+  Dijkstra + TSP           :   0.0362 ms
+  Total End-to-End         :   0.0654 ms
+================================================================================

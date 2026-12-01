@@ -1,0 +1,106 @@
+================================================================================
+MINI-COURIER PLANNER — EXECUTION TRACE (Mehak | Roll No: 2501410004)
+Scenario: Delhi-Noida Regional Corridor (Medium) | Hub: Central_Hub | Capacity: 50 kg
+Sorting: bottom_up_merge | Routing: nearest_neighbor
+================================================================================
+
+--- Phase 2A: Prioritized Shipments (Deadline & Urgency) (20) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S03    AIIMS_Ring         1h    1       4     92  23.00 Surgical Stents
+S01    Connaught_Pl       2h    1       6    115  19.17 HSM Crypto Module
+S02    Noida_Sec62        2h    1       8    136  17.00 Blade Server PSU
+S06    Lajpat_Nagar       3h    2       3     62  20.67 POS Card Readers
+S08    IIT_Gate           3h    2       4     74  18.50 FPGA Dev Kits
+S04    Okhla_Ph2          3h    2       5     85  17.00 CNC Controller Board
+S05    Noida_Sec18        4h    2       7    108  15.43 Optical Transceivers
+S12    Malviya_Nagar      4h    3       2     38  19.00 Insulin Vials
+S10    Saket              4h    3       3     51  17.00 Dental Implants
+S07    Mayur_Vihar        5h    2       5     76  15.20 Passport Documents
+S11    Nehru_Place        5h    3       5     70  14.00 Motherboard Batch
+S09    Hauz_Khas          6h    3       6     84  14.00 Calibration Weights
+S13    Connaught_Pl       7h    4       9     95  10.56 Audit Archives
+S16    Mayur_Vihar        8h    4       4     48  12.00 LED Panels
+S14    Noida_Sec62        8h    4       7     78  11.14 CAT6A Spools
+S15    Okhla_Ph2          9h    4       6     66  11.00 Packing Labels
+S19    Saket             10h    5       4     46  11.50 Ceramic Samples
+S17    Nehru_Place       10h    5       8     82  10.25 UPS Chassis
+S18    Noida_Sec18       11h    5       5     54  10.80 Retail Signage
+S20    Hauz_Khas         12h    5       6     60  10.00 Art Supplies
+
+--- Phase 2B: Loaded Shipments (Optimal 0/1 Knapsack DP) (10) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S03    AIIMS_Ring         1h    1       4     92  23.00 Surgical Stents
+S01    Connaught_Pl       2h    1       6    115  19.17 HSM Crypto Module
+S02    Noida_Sec62        2h    1       8    136  17.00 Blade Server PSU
+S06    Lajpat_Nagar       3h    2       3     62  20.67 POS Card Readers
+S08    IIT_Gate           3h    2       4     74  18.50 FPGA Dev Kits
+S04    Okhla_Ph2          3h    2       5     85  17.00 CNC Controller Board
+S05    Noida_Sec18        4h    2       7    108  15.43 Optical Transceivers
+S12    Malviya_Nagar      4h    3       2     38  19.00 Insulin Vials
+S07    Mayur_Vihar        5h    2       5     76  15.20 Passport Documents
+S09    Hauz_Khas          6h    3       6     84  14.00 Calibration Weights
+
+--- Postponed Shipments (Next Dispatch) (10) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S10    Saket              4h    3       3     51  17.00 Dental Implants
+S11    Nehru_Place        5h    3       5     70  14.00 Motherboard Batch
+S13    Connaught_Pl       7h    4       9     95  10.56 Audit Archives
+S16    Mayur_Vihar        8h    4       4     48  12.00 LED Panels
+S14    Noida_Sec62        8h    4       7     78  11.14 CAT6A Spools
+S15    Okhla_Ph2          9h    4       6     66  11.00 Packing Labels
+S19    Saket             10h    5       4     46  11.50 Ceramic Samples
+S17    Nehru_Place       10h    5       8     82  10.25 UPS Chassis
+S18    Noida_Sec18       11h    5       5     54  10.80 Retail Signage
+S20    Hauz_Khas         12h    5       6     60  10.00 Art Supplies
+
+Load Summary: 50/50 kg (100.00% utilized) | Total Value = 870
+Greedy V/W Baseline : 10 items, 47/50 kg, Value = 837 (DP gain = +33)
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+From \ To         Central_Hub     AIIMS_Ring   Connaught_Pl    Noida_Sec62   Lajpat_Nagar       IIT_Gate      Okhla_Ph2    Noida_Sec18  Malviya_Nagar    Mayur_Vihar      Hauz_Khas
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Central_Hub              0.00          11.80          18.20          25.00          10.70           7.40          10.20          19.10           4.10          16.40           7.50
+AIIMS_Ring              11.80           0.00           6.40          20.60           6.30           8.80          16.00          17.80           7.70          12.00           4.30
+Connaught_Pl            18.20           6.40           0.00          17.40          12.70          15.20          22.40          14.60          14.10           8.80          10.70
+Noida_Sec62             25.00          20.60          17.40           0.00          14.30          24.30          15.60           6.70          23.20           8.60          19.80
+Lajpat_Nagar            10.70           6.30          12.70          14.30           0.00          10.00           9.70          11.50           8.90           5.70           5.50
+IIT_Gate                 7.40           8.80          15.20          24.30          10.00           0.00          17.60          21.50           3.30          15.70           4.50
+Okhla_Ph2               10.20          16.00          22.40          15.60           9.70          17.60           0.00           8.90          14.30          14.70          15.20
+Noida_Sec18             19.10          17.80          14.60           6.70          11.50          21.50           8.90           0.00          20.40           5.80          17.00
+Malviya_Nagar            4.10           7.70          14.10          23.20           8.90           3.30          14.30          20.40           0.00          14.60           3.40
+Mayur_Vihar             16.40          12.00           8.80           8.60           5.70          15.70          14.70           5.80          14.60           0.00          11.20
+Hauz_Khas                7.50           4.30          10.70          19.80           5.50           4.50          15.20          17.00           3.40          11.20           0.00
+
+--- Phase 3B: Delivery Route Sequence ---
+Stop Order    : Central_Hub -> Malviya_Nagar -> IIT_Gate -> Hauz_Khas -> AIIMS_Ring -> Lajpat_Nagar -> Mayur_Vihar -> Noida_Sec18 -> Noida_Sec62 -> Okhla_Ph2 -> Connaught_Pl -> Central_Hub
+Road Traversal: Central_Hub -> Malviya_Nagar -> IIT_Gate -> Hauz_Khas -> AIIMS_Ring -> Lajpat_Nagar -> Mayur_Vihar -> Noida_Sec18 -> Noida_Sec62 -> Noida_Sec18 -> Okhla_Ph2 -> Nehru_Place -> Lajpat_Nagar -> AIIMS_Ring -> Connaught_Pl -> AIIMS_Ring -> Hauz_Khas -> Malviya_Nagar -> Central_Hub
+
+Segment Breakdown:
+  Leg 01: Central_Hub -> Malviya_Nagar | 4.10 km | Path: Central_Hub -> Malviya_Nagar
+  Leg 02: Malviya_Nagar -> IIT_Gate | 3.30 km | Path: Malviya_Nagar -> IIT_Gate
+  Leg 03: IIT_Gate -> Hauz_Khas | 4.50 km | Path: IIT_Gate -> Hauz_Khas
+  Leg 04: Hauz_Khas -> AIIMS_Ring | 4.30 km | Path: Hauz_Khas -> AIIMS_Ring
+  Leg 05: AIIMS_Ring -> Lajpat_Nagar | 6.30 km | Path: AIIMS_Ring -> Lajpat_Nagar
+  Leg 06: Lajpat_Nagar -> Mayur_Vihar | 5.70 km | Path: Lajpat_Nagar -> Mayur_Vihar
+  Leg 07: Mayur_Vihar -> Noida_Sec18 | 5.80 km | Path: Mayur_Vihar -> Noida_Sec18
+  Leg 08: Noida_Sec18 -> Noida_Sec62 | 6.70 km | Path: Noida_Sec18 -> Noida_Sec62
+  Leg 09: Noida_Sec62 -> Okhla_Ph2 | 15.60 km | Path: Noida_Sec62 -> Noida_Sec18 -> Okhla_Ph2
+  Leg 10: Okhla_Ph2 -> Connaught_Pl | 22.40 km | Path: Okhla_Ph2 -> Nehru_Place -> Lajpat_Nagar -> AIIMS_Ring -> Connaught_Pl
+  Leg 11: Connaught_Pl -> Central_Hub | 18.20 km | Path: Connaught_Pl -> AIIMS_Ring -> Hauz_Khas -> Malviya_Nagar -> Central_Hub
+
+Total Route Distance: 96.90 km
+
+--- Phase 4: Route Quality Comparison ---
+Nearest-Neighbor TSP : 96.90 km
+NN + 2-Opt Refined   : 73.30 km (Central_Hub -> Okhla_Ph2 -> Noida_Sec18 -> Noida_Sec62 -> Mayur_Vihar -> Connaught_Pl -> AIIMS_Ring -> Lajpat_Nagar -> Hauz_Khas -> IIT_Gate -> Malviya_Nagar -> Central_Hub)
+Held-Karp Exact TSP  : 73.30 km (Central_Hub -> Okhla_Ph2 -> Noida_Sec18 -> Noida_Sec62 -> Mayur_Vihar -> Connaught_Pl -> AIIMS_Ring -> Lajpat_Nagar -> Hauz_Khas -> IIT_Gate -> Malviya_Nagar -> Central_Hub) [NN/Exact = 1.322x]
+
+--- Phase 4: Stage Execution Timings ---
+  Sorting (bottom_up_merge):   0.0180 ms
+  0/1 Knapsack DP          :   0.0365 ms
+  Dijkstra + TSP           :   0.0891 ms
+  Total End-to-End         :   0.1492 ms
+================================================================================

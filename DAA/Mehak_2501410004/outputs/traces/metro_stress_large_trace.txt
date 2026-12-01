@@ -1,0 +1,517 @@
+================================================================================
+MINI-COURIER PLANNER — EXECUTION TRACE (Mehak | Roll No: 2501410004)
+Scenario: Metro NCR Stress Network (65 Locations, 220 Shipments) | Hub: Central_Hub | Capacity: 160 kg
+Sorting: bottom_up_merge | Routing: nearest_neighbor_2opt
+================================================================================
+
+--- Phase 2A: Prioritized Shipments (Deadline & Urgency) (220) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S219   Sector_026         1h    2       2    113  56.50 Courier Package #219
+S139   Sector_016         1h    2       9     96  10.67 Courier Package #139
+S162   Sector_040         1h    3       1     68  68.00 Courier Package #162
+S204   Sector_024         1h    3      13     87   6.69 Courier Package #204
+S213   Sector_062         1h    4       2     69  34.50 Courier Package #213
+S074   Sector_004         1h    4      11     82   7.45 Courier Package #74
+S027   Sector_060         2h    1       4    109  27.25 Courier Package #27
+S144   Sector_035         2h    1       8     94  11.75 Courier Package #144
+S132   Sector_012         2h    1      11    114  10.36 Courier Package #132
+S050   Sector_047         2h    2       4    121  30.25 Courier Package #50
+S066   Sector_012         2h    2       6    100  16.67 Courier Package #66
+S160   Sector_063         2h    3       1     94  94.00 Courier Package #160
+S177   Sector_006         2h    5       8     57   7.12 Courier Package #177
+S218   Sector_008         2h    5      10     35   3.50 Courier Package #218
+S123   Sector_029         3h    1       5    102  20.40 Courier Package #123
+S196   Sector_055         3h    1       6     95  15.83 Courier Package #196
+S048   Sector_059         3h    1      10    122  12.20 Courier Package #48
+S109   Sector_044         3h    2       7     79  11.29 Courier Package #109
+S086   Sector_056         3h    2       9     78   8.67 Courier Package #86
+S202   Sector_013         3h    4       1     88  88.00 Courier Package #202
+S093   Sector_007         3h    4       2     86  43.00 Courier Package #93
+S053   Sector_011         3h    4      12     60   5.00 Courier Package #53
+S072   Sector_062         4h    1      12    135  11.25 Courier Package #72
+S110   Sector_064         4h    1      12    117   9.75 Courier Package #110
+S068   Sector_043         4h    2       6     93  15.50 Courier Package #68
+S161   Sector_003         4h    3       7     63   9.00 Courier Package #161
+S089   Sector_064         4h    3      12     90   7.50 Courier Package #89
+S216   Sector_053         4h    3      12     77   6.42 Courier Package #216
+S030   Sector_061         4h    3      14     86   6.14 Courier Package #30
+S106   Sector_026         4h    3      11     63   5.73 Courier Package #106
+S168   Sector_060         4h    4       9     50   5.56 Courier Package #168
+S220   Sector_049         5h    1       6    102  17.00 Courier Package #220
+S137   Sector_018         5h    1      13    106   8.15 Courier Package #137
+S022   Sector_041         5h    2      13     78   6.00 Courier Package #22
+S100   Sector_009         5h    3       1     99  99.00 Courier Package #100
+S186   Sector_007         5h    3       6     91  15.17 Courier Package #186
+S111   Sector_032         5h    3       7     86  12.29 Courier Package #111
+S189   Sector_036         5h    3      10    107  10.70 Courier Package #189
+S079   Sector_027         5h    3      12     80   6.67 Courier Package #79
+S103   Sector_011         5h    4       9     73   8.11 Courier Package #103
+S198   Sector_056         5h    5       4     55  13.75 Courier Package #198
+S076   Sector_005         5h    5       8     77   9.62 Courier Package #76
+S166   Sector_009         5h    5      11     72   6.55 Courier Package #166
+S211   Sector_045         5h    5       7     41   5.86 Courier Package #211
+S069   Sector_057         5h    5       6     35   5.83 Courier Package #69
+S178   Sector_040         6h    1       6    103  17.17 Courier Package #178
+S062   Sector_064         6h    1      13    129   9.92 Courier Package #62
+S209   Sector_040         6h    1      14    123   8.79 Courier Package #209
+S215   Sector_001         6h    3      13     96   7.38 Courier Package #215
+S128   Sector_062         6h    3      11     78   7.09 Courier Package #128
+S147   Sector_049         6h    4       1     70  70.00 Courier Package #147
+S052   Sector_033         6h    4       9     69   7.67 Courier Package #52
+S193   Sector_007         6h    4      11     64   5.82 Courier Package #193
+S083   Sector_043         6h    5       1     78  78.00 Courier Package #83
+S181   Sector_055         6h    5       2     70  35.00 Courier Package #181
+S158   Sector_064         7h    3       6    100  16.67 Courier Package #158
+S129   Sector_027         7h    3      11     99   9.00 Courier Package #129
+S138   Sector_014         7h    4      14     77   5.50 Courier Package #138
+S155   Sector_006         7h    5       3     60  20.00 Courier Package #155
+S148   Sector_062         8h    1      12    125  10.42 Courier Package #148
+S042   Sector_062         8h    2       6    112  18.67 Courier Package #42
+S108   Sector_064         8h    2       8    109  13.62 Courier Package #108
+S073   Sector_021         8h    2       6     80  13.33 Courier Package #73
+S203   Sector_009         8h    2       9    110  12.22 Courier Package #203
+S001   Sector_035         8h    2      11    110  10.00 Courier Package #1
+S102   Sector_023         8h    3       1     90  90.00 Courier Package #102
+S024   Sector_041         8h    3       2     70  35.00 Courier Package #24
+S130   Sector_043         8h    3       3     78  26.00 Courier Package #130
+S046   Sector_063         8h    3       3     65  21.67 Courier Package #46
+S200   Sector_012         8h    3       4     69  17.25 Courier Package #200
+S057   Sector_041         8h    3       6     85  14.17 Courier Package #57
+S037   Sector_047         8h    3       5     68  13.60 Courier Package #37
+S172   Sector_051         8h    4       6     67  11.17 Courier Package #172
+S017   Sector_002         8h    4       6     62  10.33 Courier Package #17
+S099   Sector_009         8h    4       6     57   9.50 Courier Package #99
+S020   Sector_008         8h    4      14     83   5.93 Courier Package #20
+S136   Sector_060         8h    5       8     35   4.38 Courier Package #136
+S126   Sector_059         9h    1       3     92  30.67 Courier Package #126
+S082   Sector_006         9h    1       5    112  22.40 Courier Package #82
+S143   Sector_015         9h    2      12    116   9.67 Courier Package #143
+S021   Sector_046         9h    2      12    112   9.33 Courier Package #21
+S134   Sector_040         9h    2      14     84   6.00 Courier Package #134
+S035   Sector_054         9h    4       2     71  35.50 Courier Package #35
+S180   Sector_006         9h    4       5     55  11.00 Courier Package #180
+S152   Sector_008         9h    4      12     87   7.25 Courier Package #152
+S131   Sector_044         9h    5       7     77  11.00 Courier Package #131
+S195   Sector_026         9h    5       4     44  11.00 Courier Package #195
+S060   Sector_011         9h    5      10     68   6.80 Courier Package #60
+S124   Sector_006        10h    1       7    112  16.00 Courier Package #124
+S175   Sector_040        10h    4       2     63  31.50 Courier Package #175
+S041   Sector_010        10h    4       9     74   8.22 Courier Package #41
+S008   Sector_007        10h    5      11     66   6.00 Courier Package #8
+S121   Sector_019        10h    5      10     47   4.70 Courier Package #121
+S015   Sector_004        10h    5      12     35   2.92 Courier Package #15
+S188   Sector_011        11h    1       5     92  18.40 Courier Package #188
+S031   Sector_052        11h    1      11     98   8.91 Courier Package #31
+S170   Sector_038        11h    2       3     95  31.67 Courier Package #170
+S004   Sector_038        11h    2       7     79  11.29 Courier Package #4
+S173   Sector_036        11h    2       7     79  11.29 Courier Package #173
+S119   Sector_039        11h    3      10     83   8.30 Courier Package #119
+S005   Sector_051        11h    3      13     97   7.46 Courier Package #5
+S176   Sector_004        11h    4       2     71  35.50 Courier Package #176
+S141   Sector_027        11h    4      14     78   5.57 Courier Package #141
+S013   Sector_013        11h    5       1     53  53.00 Courier Package #13
+S120   Sector_015        11h    5       3     68  22.67 Courier Package #120
+S217   Sector_031        12h    1       1    108 108.00 Courier Package #217
+S135   Sector_013        12h    1       1     99  99.00 Courier Package #135
+S049   Sector_045        12h    1      10    108  10.80 Courier Package #49
+S091   Sector_023        12h    2      11     91   8.27 Courier Package #91
+S018   Sector_032        12h    4       1     54  54.00 Courier Package #18
+S115   Sector_063        13h    1       3     99  33.00 Courier Package #115
+S019   Sector_021        13h    1      12     93   7.75 Courier Package #19
+S163   Sector_061        13h    2       1    112 112.00 Courier Package #163
+S084   Sector_032        13h    4       2     83  41.50 Courier Package #84
+S113   Sector_038        13h    5       5     61  12.20 Courier Package #113
+S014   Sector_024        13h    5       5     43   8.60 Courier Package #14
+S090   Sector_061        13h    5       8     55   6.88 Courier Package #90
+S034   Sector_024        13h    5      11     62   5.64 Courier Package #34
+S208   Sector_035        14h    1       3     91  30.33 Courier Package #208
+S002   Sector_002        14h    1       7     92  13.14 Courier Package #2
+S036   Sector_030        14h    1      11     90   8.18 Courier Package #36
+S117   Sector_017        14h    2       8     88  11.00 Courier Package #117
+S078   Sector_002        14h    3       6     88  14.67 Courier Package #78
+S059   Sector_021        14h    3      10     90   9.00 Courier Package #59
+S159   Sector_048        14h    3      14     76   5.43 Courier Package #159
+S114   Sector_060        14h    4       2     69  34.50 Courier Package #114
+S032   Sector_040        14h    5       9     60   6.67 Courier Package #32
+S012   Sector_027        14h    5       8     40   5.00 Courier Package #12
+S009   Sector_008        15h    1      10    110  11.00 Courier Package #9
+S094   Sector_026        15h    2       6    117  19.50 Courier Package #94
+S075   Sector_026        15h    3       6    107  17.83 Courier Package #75
+S145   Sector_022        15h    4       1     57  57.00 Courier Package #145
+S118   Sector_042        15h    4       4     78  19.50 Courier Package #118
+S151   Sector_061        15h    4       4     74  18.50 Courier Package #151
+S184   Sector_029        15h    5      12     77   6.42 Courier Package #184
+S081   Sector_063        15h    5       9     54   6.00 Courier Package #81
+S058   Sector_004        15h    5       8     42   5.25 Courier Package #58
+S006   Sector_027        16h    2      11    102   9.27 Courier Package #6
+S157   Sector_028        16h    3      14     82   5.86 Courier Package #157
+S194   Sector_051        16h    5       9     48   5.33 Courier Package #194
+S116   Sector_054        17h    1       1    113 113.00 Courier Package #116
+S033   Sector_024        17h    1      11    132  12.00 Courier Package #33
+S187   Sector_029        17h    1      13    131  10.08 Courier Package #187
+S104   Sector_051        17h    2       1     90  90.00 Courier Package #104
+S183   Sector_023        17h    2      10     76   7.60 Courier Package #183
+S064   Sector_046        17h    3       4     90  22.50 Courier Package #64
+S185   Sector_015        17h    3      10    101  10.10 Courier Package #185
+S210   Sector_038        17h    4       1     72  72.00 Courier Package #210
+S154   Sector_026        17h    4      10     91   9.10 Courier Package #154
+S007   Sector_043        17h    5      10     65   6.50 Courier Package #7
+S095   Sector_046        18h    1       9    110  12.22 Courier Package #95
+S140   Sector_028        18h    2       2    113  56.50 Courier Package #140
+S029   Sector_003        18h    3       4     72  18.00 Courier Package #29
+S045   Sector_032        18h    4      10     54   5.40 Courier Package #45
+S044   Sector_048        18h    5       4     48  12.00 Courier Package #44
+S206   Sector_025        18h    5       9     40   4.44 Courier Package #206
+S010   Sector_046        18h    5      12     36   3.00 Courier Package #10
+S146   Sector_057        19h    1       3    128  42.67 Courier Package #146
+S077   Sector_025        19h    1       3    112  37.33 Courier Package #77
+S207   Sector_024        19h    1      14    111   7.93 Courier Package #207
+S085   Sector_022        19h    2       4     99  24.75 Courier Package #85
+S149   Sector_004        19h    2       6     95  15.83 Courier Package #149
+S190   Sector_057        19h    2      12    120  10.00 Courier Package #190
+S133   Sector_009        19h    2      12     82   6.83 Courier Package #133
+S150   Sector_036        19h    3       1     76  76.00 Courier Package #150
+S101   Sector_038        19h    3       8     89  11.12 Courier Package #101
+S098   Sector_022        19h    3       6     62  10.33 Courier Package #98
+S047   Sector_060        19h    4       6     74  12.33 Courier Package #47
+S092   Sector_004        19h    4      14     66   4.71 Courier Package #92
+S026   Sector_005        20h    1       7     95  13.57 Courier Package #26
+S038   Sector_014        20h    1      13    132  10.15 Courier Package #38
+S051   Sector_032        20h    2       4    112  28.00 Courier Package #51
+S156   Sector_057        20h    2      12    110   9.17 Courier Package #156
+S122   Sector_034        20h    4       2     90  45.00 Courier Package #122
+S127   Sector_027        20h    4       5     78  15.60 Courier Package #127
+S212   Sector_030        20h    4       7     57   8.14 Courier Package #212
+S179   Sector_032        20h    5       6     54   9.00 Courier Package #179
+S070   Sector_050        20h    5       6     50   8.33 Courier Package #70
+S025   Sector_031        21h    1       1    115 115.00 Courier Package #25
+S023   Sector_001        21h    2      10    110  11.00 Courier Package #23
+S165   Sector_009        21h    2      13    109   8.38 Courier Package #165
+S142   Sector_044        21h    3       1     80  80.00 Courier Package #142
+S003   Sector_044        21h    3      10     77   7.70 Courier Package #3
+S107   Sector_009        21h    3      14    102   7.29 Courier Package #107
+S192   Sector_055        21h    4       2     54  27.00 Courier Package #192
+S171   Sector_006        21h    4       3     68  22.67 Courier Package #171
+S153   Sector_055        21h    4       4     57  14.25 Courier Package #153
+S061   Sector_027        21h    4       7     63   9.00 Courier Package #61
+S016   Sector_002        21h    4      13     75   5.77 Courier Package #16
+S011   Sector_050        22h    1       8    132  16.50 Courier Package #11
+S097   Sector_063        22h    1       8    122  15.25 Courier Package #97
+S028   Sector_004        22h    1       8    119  14.88 Courier Package #28
+S197   Sector_011        22h    1       9     90  10.00 Courier Package #197
+S040   Sector_020        22h    2       8    109  13.62 Courier Package #40
+S169   Sector_059        22h    2       8     82  10.25 Courier Package #169
+S087   Sector_063        22h    3       3     99  33.00 Courier Package #87
+S112   Sector_017        22h    3      10    103  10.30 Courier Package #112
+S174   Sector_015        22h    4       1     83  83.00 Courier Package #174
+S105   Sector_033        22h    4       4     67  16.75 Courier Package #105
+S071   Sector_010        22h    5       4     56  14.00 Courier Package #71
+S080   Sector_005        22h    5      14     52   3.71 Courier Package #80
+S039   Sector_052        22h    5      13     39   3.00 Courier Package #39
+S199   Sector_017        23h    1      11    114  10.36 Courier Package #199
+S125   Sector_062        23h    2       2    107  53.50 Courier Package #125
+S055   Sector_064        23h    2       9    114  12.67 Courier Package #55
+S054   Sector_003        23h    2      12    121  10.08 Courier Package #54
+S182   Sector_050        23h    2      13     93   7.15 Courier Package #182
+S067   Sector_055        23h    3       6     97  16.17 Courier Package #67
+S205   Sector_044        23h    3      12     63   5.25 Courier Package #205
+S096   Sector_050        23h    4       9     68   7.56 Courier Package #96
+S214   Sector_002        23h    5       1     76  76.00 Courier Package #214
+S065   Sector_011        23h    5       1     41  41.00 Courier Package #65
+S201   Sector_045        23h    5       7     72  10.29 Courier Package #201
+S056   Sector_039        24h    1       9     97  10.78 Courier Package #56
+S167   Sector_041        24h    3      13    106   8.15 Courier Package #167
+S063   Sector_025        24h    3      11     64   5.82 Courier Package #63
+S043   Sector_002        24h    4       4     80  20.00 Courier Package #43
+S191   Sector_016        24h    4      13     86   6.62 Courier Package #191
+S088   Sector_009        24h    4      14     78   5.57 Courier Package #88
+S164   Sector_007        24h    5      10     40   4.00 Courier Package #164
+
+--- Phase 2B: Loaded Shipments (Optimal 0/1 Knapsack DP) (64) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S219   Sector_026         1h    2       2    113  56.50 Courier Package #219
+S162   Sector_040         1h    3       1     68  68.00 Courier Package #162
+S213   Sector_062         1h    4       2     69  34.50 Courier Package #213
+S027   Sector_060         2h    1       4    109  27.25 Courier Package #27
+S050   Sector_047         2h    2       4    121  30.25 Courier Package #50
+S160   Sector_063         2h    3       1     94  94.00 Courier Package #160
+S123   Sector_029         3h    1       5    102  20.40 Courier Package #123
+S202   Sector_013         3h    4       1     88  88.00 Courier Package #202
+S093   Sector_007         3h    4       2     86  43.00 Courier Package #93
+S100   Sector_009         5h    3       1     99  99.00 Courier Package #100
+S178   Sector_040         6h    1       6    103  17.17 Courier Package #178
+S147   Sector_049         6h    4       1     70  70.00 Courier Package #147
+S083   Sector_043         6h    5       1     78  78.00 Courier Package #83
+S181   Sector_055         6h    5       2     70  35.00 Courier Package #181
+S155   Sector_006         7h    5       3     60  20.00 Courier Package #155
+S042   Sector_062         8h    2       6    112  18.67 Courier Package #42
+S102   Sector_023         8h    3       1     90  90.00 Courier Package #102
+S024   Sector_041         8h    3       2     70  35.00 Courier Package #24
+S130   Sector_043         8h    3       3     78  26.00 Courier Package #130
+S046   Sector_063         8h    3       3     65  21.67 Courier Package #46
+S200   Sector_012         8h    3       4     69  17.25 Courier Package #200
+S126   Sector_059         9h    1       3     92  30.67 Courier Package #126
+S082   Sector_006         9h    1       5    112  22.40 Courier Package #82
+S035   Sector_054         9h    4       2     71  35.50 Courier Package #35
+S175   Sector_040        10h    4       2     63  31.50 Courier Package #175
+S170   Sector_038        11h    2       3     95  31.67 Courier Package #170
+S176   Sector_004        11h    4       2     71  35.50 Courier Package #176
+S013   Sector_013        11h    5       1     53  53.00 Courier Package #13
+S120   Sector_015        11h    5       3     68  22.67 Courier Package #120
+S217   Sector_031        12h    1       1    108 108.00 Courier Package #217
+S135   Sector_013        12h    1       1     99  99.00 Courier Package #135
+S018   Sector_032        12h    4       1     54  54.00 Courier Package #18
+S115   Sector_063        13h    1       3     99  33.00 Courier Package #115
+S163   Sector_061        13h    2       1    112 112.00 Courier Package #163
+S084   Sector_032        13h    4       2     83  41.50 Courier Package #84
+S208   Sector_035        14h    1       3     91  30.33 Courier Package #208
+S114   Sector_060        14h    4       2     69  34.50 Courier Package #114
+S094   Sector_026        15h    2       6    117  19.50 Courier Package #94
+S075   Sector_026        15h    3       6    107  17.83 Courier Package #75
+S145   Sector_022        15h    4       1     57  57.00 Courier Package #145
+S118   Sector_042        15h    4       4     78  19.50 Courier Package #118
+S151   Sector_061        15h    4       4     74  18.50 Courier Package #151
+S116   Sector_054        17h    1       1    113 113.00 Courier Package #116
+S104   Sector_051        17h    2       1     90  90.00 Courier Package #104
+S064   Sector_046        17h    3       4     90  22.50 Courier Package #64
+S210   Sector_038        17h    4       1     72  72.00 Courier Package #210
+S140   Sector_028        18h    2       2    113  56.50 Courier Package #140
+S029   Sector_003        18h    3       4     72  18.00 Courier Package #29
+S146   Sector_057        19h    1       3    128  42.67 Courier Package #146
+S077   Sector_025        19h    1       3    112  37.33 Courier Package #77
+S085   Sector_022        19h    2       4     99  24.75 Courier Package #85
+S150   Sector_036        19h    3       1     76  76.00 Courier Package #150
+S051   Sector_032        20h    2       4    112  28.00 Courier Package #51
+S122   Sector_034        20h    4       2     90  45.00 Courier Package #122
+S025   Sector_031        21h    1       1    115 115.00 Courier Package #25
+S142   Sector_044        21h    3       1     80  80.00 Courier Package #142
+S192   Sector_055        21h    4       2     54  27.00 Courier Package #192
+S171   Sector_006        21h    4       3     68  22.67 Courier Package #171
+S087   Sector_063        22h    3       3     99  33.00 Courier Package #87
+S174   Sector_015        22h    4       1     83  83.00 Courier Package #174
+S125   Sector_062        23h    2       2    107  53.50 Courier Package #125
+S214   Sector_002        23h    5       1     76  76.00 Courier Package #214
+S065   Sector_011        23h    5       1     41  41.00 Courier Package #65
+S043   Sector_002        24h    4       4     80  20.00 Courier Package #43
+
+--- Postponed Shipments (Next Dispatch) (156) ---
+ID     Destination       Due Prio  Wt(kg)  Value    V/W Item
+------------------------------------------------------------
+S139   Sector_016         1h    2       9     96  10.67 Courier Package #139
+S204   Sector_024         1h    3      13     87   6.69 Courier Package #204
+S074   Sector_004         1h    4      11     82   7.45 Courier Package #74
+S144   Sector_035         2h    1       8     94  11.75 Courier Package #144
+S132   Sector_012         2h    1      11    114  10.36 Courier Package #132
+S066   Sector_012         2h    2       6    100  16.67 Courier Package #66
+S177   Sector_006         2h    5       8     57   7.12 Courier Package #177
+S218   Sector_008         2h    5      10     35   3.50 Courier Package #218
+S196   Sector_055         3h    1       6     95  15.83 Courier Package #196
+S048   Sector_059         3h    1      10    122  12.20 Courier Package #48
+S109   Sector_044         3h    2       7     79  11.29 Courier Package #109
+S086   Sector_056         3h    2       9     78   8.67 Courier Package #86
+S053   Sector_011         3h    4      12     60   5.00 Courier Package #53
+S072   Sector_062         4h    1      12    135  11.25 Courier Package #72
+S110   Sector_064         4h    1      12    117   9.75 Courier Package #110
+S068   Sector_043         4h    2       6     93  15.50 Courier Package #68
+S161   Sector_003         4h    3       7     63   9.00 Courier Package #161
+S089   Sector_064         4h    3      12     90   7.50 Courier Package #89
+S216   Sector_053         4h    3      12     77   6.42 Courier Package #216
+S030   Sector_061         4h    3      14     86   6.14 Courier Package #30
+S106   Sector_026         4h    3      11     63   5.73 Courier Package #106
+S168   Sector_060         4h    4       9     50   5.56 Courier Package #168
+S220   Sector_049         5h    1       6    102  17.00 Courier Package #220
+S137   Sector_018         5h    1      13    106   8.15 Courier Package #137
+S022   Sector_041         5h    2      13     78   6.00 Courier Package #22
+S186   Sector_007         5h    3       6     91  15.17 Courier Package #186
+S111   Sector_032         5h    3       7     86  12.29 Courier Package #111
+S189   Sector_036         5h    3      10    107  10.70 Courier Package #189
+S079   Sector_027         5h    3      12     80   6.67 Courier Package #79
+S103   Sector_011         5h    4       9     73   8.11 Courier Package #103
+S198   Sector_056         5h    5       4     55  13.75 Courier Package #198
+S076   Sector_005         5h    5       8     77   9.62 Courier Package #76
+S166   Sector_009         5h    5      11     72   6.55 Courier Package #166
+S211   Sector_045         5h    5       7     41   5.86 Courier Package #211
+S069   Sector_057         5h    5       6     35   5.83 Courier Package #69
+S062   Sector_064         6h    1      13    129   9.92 Courier Package #62
+S209   Sector_040         6h    1      14    123   8.79 Courier Package #209
+S215   Sector_001         6h    3      13     96   7.38 Courier Package #215
+S128   Sector_062         6h    3      11     78   7.09 Courier Package #128
+S052   Sector_033         6h    4       9     69   7.67 Courier Package #52
+S193   Sector_007         6h    4      11     64   5.82 Courier Package #193
+S158   Sector_064         7h    3       6    100  16.67 Courier Package #158
+S129   Sector_027         7h    3      11     99   9.00 Courier Package #129
+S138   Sector_014         7h    4      14     77   5.50 Courier Package #138
+S148   Sector_062         8h    1      12    125  10.42 Courier Package #148
+S108   Sector_064         8h    2       8    109  13.62 Courier Package #108
+S073   Sector_021         8h    2       6     80  13.33 Courier Package #73
+S203   Sector_009         8h    2       9    110  12.22 Courier Package #203
+S001   Sector_035         8h    2      11    110  10.00 Courier Package #1
+S057   Sector_041         8h    3       6     85  14.17 Courier Package #57
+S037   Sector_047         8h    3       5     68  13.60 Courier Package #37
+S172   Sector_051         8h    4       6     67  11.17 Courier Package #172
+S017   Sector_002         8h    4       6     62  10.33 Courier Package #17
+S099   Sector_009         8h    4       6     57   9.50 Courier Package #99
+S020   Sector_008         8h    4      14     83   5.93 Courier Package #20
+S136   Sector_060         8h    5       8     35   4.38 Courier Package #136
+S143   Sector_015         9h    2      12    116   9.67 Courier Package #143
+S021   Sector_046         9h    2      12    112   9.33 Courier Package #21
+S134   Sector_040         9h    2      14     84   6.00 Courier Package #134
+S180   Sector_006         9h    4       5     55  11.00 Courier Package #180
+S152   Sector_008         9h    4      12     87   7.25 Courier Package #152
+S131   Sector_044         9h    5       7     77  11.00 Courier Package #131
+S195   Sector_026         9h    5       4     44  11.00 Courier Package #195
+S060   Sector_011         9h    5      10     68   6.80 Courier Package #60
+S124   Sector_006        10h    1       7    112  16.00 Courier Package #124
+S041   Sector_010        10h    4       9     74   8.22 Courier Package #41
+S008   Sector_007        10h    5      11     66   6.00 Courier Package #8
+S121   Sector_019        10h    5      10     47   4.70 Courier Package #121
+S015   Sector_004        10h    5      12     35   2.92 Courier Package #15
+S188   Sector_011        11h    1       5     92  18.40 Courier Package #188
+S031   Sector_052        11h    1      11     98   8.91 Courier Package #31
+S004   Sector_038        11h    2       7     79  11.29 Courier Package #4
+S173   Sector_036        11h    2       7     79  11.29 Courier Package #173
+S119   Sector_039        11h    3      10     83   8.30 Courier Package #119
+S005   Sector_051        11h    3      13     97   7.46 Courier Package #5
+S141   Sector_027        11h    4      14     78   5.57 Courier Package #141
+S049   Sector_045        12h    1      10    108  10.80 Courier Package #49
+S091   Sector_023        12h    2      11     91   8.27 Courier Package #91
+S019   Sector_021        13h    1      12     93   7.75 Courier Package #19
+S113   Sector_038        13h    5       5     61  12.20 Courier Package #113
+S014   Sector_024        13h    5       5     43   8.60 Courier Package #14
+S090   Sector_061        13h    5       8     55   6.88 Courier Package #90
+S034   Sector_024        13h    5      11     62   5.64 Courier Package #34
+S002   Sector_002        14h    1       7     92  13.14 Courier Package #2
+S036   Sector_030        14h    1      11     90   8.18 Courier Package #36
+S117   Sector_017        14h    2       8     88  11.00 Courier Package #117
+S078   Sector_002        14h    3       6     88  14.67 Courier Package #78
+S059   Sector_021        14h    3      10     90   9.00 Courier Package #59
+S159   Sector_048        14h    3      14     76   5.43 Courier Package #159
+S032   Sector_040        14h    5       9     60   6.67 Courier Package #32
+S012   Sector_027        14h    5       8     40   5.00 Courier Package #12
+S009   Sector_008        15h    1      10    110  11.00 Courier Package #9
+S184   Sector_029        15h    5      12     77   6.42 Courier Package #184
+S081   Sector_063        15h    5       9     54   6.00 Courier Package #81
+S058   Sector_004        15h    5       8     42   5.25 Courier Package #58
+S006   Sector_027        16h    2      11    102   9.27 Courier Package #6
+S157   Sector_028        16h    3      14     82   5.86 Courier Package #157
+S194   Sector_051        16h    5       9     48   5.33 Courier Package #194
+S033   Sector_024        17h    1      11    132  12.00 Courier Package #33
+S187   Sector_029        17h    1      13    131  10.08 Courier Package #187
+S183   Sector_023        17h    2      10     76   7.60 Courier Package #183
+S185   Sector_015        17h    3      10    101  10.10 Courier Package #185
+S154   Sector_026        17h    4      10     91   9.10 Courier Package #154
+S007   Sector_043        17h    5      10     65   6.50 Courier Package #7
+S095   Sector_046        18h    1       9    110  12.22 Courier Package #95
+S045   Sector_032        18h    4      10     54   5.40 Courier Package #45
+S044   Sector_048        18h    5       4     48  12.00 Courier Package #44
+S206   Sector_025        18h    5       9     40   4.44 Courier Package #206
+S010   Sector_046        18h    5      12     36   3.00 Courier Package #10
+S207   Sector_024        19h    1      14    111   7.93 Courier Package #207
+S149   Sector_004        19h    2       6     95  15.83 Courier Package #149
+S190   Sector_057        19h    2      12    120  10.00 Courier Package #190
+S133   Sector_009        19h    2      12     82   6.83 Courier Package #133
+S101   Sector_038        19h    3       8     89  11.12 Courier Package #101
+S098   Sector_022        19h    3       6     62  10.33 Courier Package #98
+S047   Sector_060        19h    4       6     74  12.33 Courier Package #47
+S092   Sector_004        19h    4      14     66   4.71 Courier Package #92
+S026   Sector_005        20h    1       7     95  13.57 Courier Package #26
+S038   Sector_014        20h    1      13    132  10.15 Courier Package #38
+S156   Sector_057        20h    2      12    110   9.17 Courier Package #156
+S127   Sector_027        20h    4       5     78  15.60 Courier Package #127
+S212   Sector_030        20h    4       7     57   8.14 Courier Package #212
+S179   Sector_032        20h    5       6     54   9.00 Courier Package #179
+S070   Sector_050        20h    5       6     50   8.33 Courier Package #70
+S023   Sector_001        21h    2      10    110  11.00 Courier Package #23
+S165   Sector_009        21h    2      13    109   8.38 Courier Package #165
+S003   Sector_044        21h    3      10     77   7.70 Courier Package #3
+S107   Sector_009        21h    3      14    102   7.29 Courier Package #107
+S153   Sector_055        21h    4       4     57  14.25 Courier Package #153
+S061   Sector_027        21h    4       7     63   9.00 Courier Package #61
+S016   Sector_002        21h    4      13     75   5.77 Courier Package #16
+S011   Sector_050        22h    1       8    132  16.50 Courier Package #11
+S097   Sector_063        22h    1       8    122  15.25 Courier Package #97
+S028   Sector_004        22h    1       8    119  14.88 Courier Package #28
+S197   Sector_011        22h    1       9     90  10.00 Courier Package #197
+S040   Sector_020        22h    2       8    109  13.62 Courier Package #40
+S169   Sector_059        22h    2       8     82  10.25 Courier Package #169
+S112   Sector_017        22h    3      10    103  10.30 Courier Package #112
+S105   Sector_033        22h    4       4     67  16.75 Courier Package #105
+S071   Sector_010        22h    5       4     56  14.00 Courier Package #71
+S080   Sector_005        22h    5      14     52   3.71 Courier Package #80
+S039   Sector_052        22h    5      13     39   3.00 Courier Package #39
+S199   Sector_017        23h    1      11    114  10.36 Courier Package #199
+S055   Sector_064        23h    2       9    114  12.67 Courier Package #55
+S054   Sector_003        23h    2      12    121  10.08 Courier Package #54
+S182   Sector_050        23h    2      13     93   7.15 Courier Package #182
+S067   Sector_055        23h    3       6     97  16.17 Courier Package #67
+S205   Sector_044        23h    3      12     63   5.25 Courier Package #205
+S096   Sector_050        23h    4       9     68   7.56 Courier Package #96
+S201   Sector_045        23h    5       7     72  10.29 Courier Package #201
+S056   Sector_039        24h    1       9     97  10.78 Courier Package #56
+S167   Sector_041        24h    3      13    106   8.15 Courier Package #167
+S063   Sector_025        24h    3      11     64   5.82 Courier Package #63
+S191   Sector_016        24h    4      13     86   6.62 Courier Package #191
+S088   Sector_009        24h    4      14     78   5.57 Courier Package #88
+S164   Sector_007        24h    5      10     40   4.00 Courier Package #164
+
+Load Summary: 160/160 kg (100.00% utilized) | Total Value = 5557
+
+--- Phase 3A: Dijkstra Shortest-Path Distance Matrix (km) ---
+  [40x40 shortest-path matrix computed via 40 Dijkstra runs]
+
+--- Phase 3B: Delivery Route Sequence ---
+Stop Order    : Central_Hub -> Sector_063 -> Sector_032 -> Sector_015 -> Sector_060 -> Sector_035 -> Sector_046 -> Sector_026 -> Sector_003 -> Sector_011 -> Sector_025 -> Sector_036 -> Sector_049 -> Sector_044 -> Sector_041 -> Sector_051 -> Sector_006 -> Sector_009 -> Sector_042 -> Sector_062 -> Sector_057 -> Sector_023 -> Sector_022 -> Sector_047 -> Sector_043 -> Sector_028 -> Sector_038 -> Sector_034 -> Sector_012 -> Sector_054 -> Sector_007 -> Sector_004 -> Sector_040 -> Sector_059 -> Sector_031 -> Sector_061 -> Sector_055 -> Sector_013 -> Sector_029 -> Sector_002 -> Central_Hub
+Road Traversal: Central_Hub -> Sector_001 -> Sector_063 -> Sector_032 -> Sector_015 -> Sector_030 -> Sector_060 -> Sector_035 -> Sector_046 -> Sector_035 -> Sector_026 -> Sector_003 -> Sector_011 -> Sector_025 -> Sector_036 -> Sector_009 -> Sector_014 -> Sector_049 -> Sector_014 -> Sector_044 -> Sector_041 -> Sector_051 -> Sector_041 -> Sector_006 -> Sector_009 -> Sector_042 -> Sector_062 -> Sector_042 -> Sector_057 -> Sector_023 -> Sector_022 -> Sector_047 -> Sector_043 -> Sector_047 -> Sector_020 -> Sector_028 -> Sector_038 -> Sector_034 -> Sector_012 -> Sector_054 -> Sector_007 -> Sector_004 -> Sector_040 -> Sector_059 -> Sector_031 -> Sector_061 -> Sector_031 -> Sector_055 -> Sector_053 -> Sector_013 -> Sector_018 -> Sector_029 -> Sector_002 -> Central_Hub
+
+Segment Breakdown:
+  Leg 01: Central_Hub -> Sector_063 | 8.15 km | Path: Central_Hub -> Sector_001 -> Sector_063
+  Leg 02: Sector_063 -> Sector_032 | 13.63 km | Path: Sector_063 -> Sector_032
+  Leg 03: Sector_032 -> Sector_015 | 6.55 km | Path: Sector_032 -> Sector_015
+  Leg 04: Sector_015 -> Sector_060 | 8.84 km | Path: Sector_015 -> Sector_030 -> Sector_060
+  Leg 05: Sector_060 -> Sector_035 | 9.79 km | Path: Sector_060 -> Sector_035
+  Leg 06: Sector_035 -> Sector_046 | 3.23 km | Path: Sector_035 -> Sector_046
+  Leg 07: Sector_046 -> Sector_026 | 6.49 km | Path: Sector_046 -> Sector_035 -> Sector_026
+  Leg 08: Sector_026 -> Sector_003 | 2.62 km | Path: Sector_026 -> Sector_003
+  Leg 09: Sector_003 -> Sector_011 | 2.87 km | Path: Sector_003 -> Sector_011
+  Leg 10: Sector_011 -> Sector_025 | 7.15 km | Path: Sector_011 -> Sector_025
+  Leg 11: Sector_025 -> Sector_036 | 6.77 km | Path: Sector_025 -> Sector_036
+  Leg 12: Sector_036 -> Sector_049 | 18.58 km | Path: Sector_036 -> Sector_009 -> Sector_014 -> Sector_049
+  Leg 13: Sector_049 -> Sector_044 | 9.48 km | Path: Sector_049 -> Sector_014 -> Sector_044
+  Leg 14: Sector_044 -> Sector_041 | 4.59 km | Path: Sector_044 -> Sector_041
+  Leg 15: Sector_041 -> Sector_051 | 3.49 km | Path: Sector_041 -> Sector_051
+  Leg 16: Sector_051 -> Sector_006 | 10.08 km | Path: Sector_051 -> Sector_041 -> Sector_006
+  Leg 17: Sector_006 -> Sector_009 | 4.68 km | Path: Sector_006 -> Sector_009
+  Leg 18: Sector_009 -> Sector_042 | 3.46 km | Path: Sector_009 -> Sector_042
+  Leg 19: Sector_042 -> Sector_062 | 2.39 km | Path: Sector_042 -> Sector_062
+  Leg 20: Sector_062 -> Sector_057 | 16.66 km | Path: Sector_062 -> Sector_042 -> Sector_057
+  Leg 21: Sector_057 -> Sector_023 | 11.04 km | Path: Sector_057 -> Sector_023
+  Leg 22: Sector_023 -> Sector_022 | 7.71 km | Path: Sector_023 -> Sector_022
+  Leg 23: Sector_022 -> Sector_047 | 10.00 km | Path: Sector_022 -> Sector_047
+  Leg 24: Sector_047 -> Sector_043 | 2.55 km | Path: Sector_047 -> Sector_043
+  Leg 25: Sector_043 -> Sector_028 | 8.29 km | Path: Sector_043 -> Sector_047 -> Sector_020 -> Sector_028
+  Leg 26: Sector_028 -> Sector_038 | 11.25 km | Path: Sector_028 -> Sector_038
+  Leg 27: Sector_038 -> Sector_034 | 3.85 km | Path: Sector_038 -> Sector_034
+  Leg 28: Sector_034 -> Sector_012 | 3.87 km | Path: Sector_034 -> Sector_012
+  Leg 29: Sector_012 -> Sector_054 | 2.58 km | Path: Sector_012 -> Sector_054
+  Leg 30: Sector_054 -> Sector_007 | 4.67 km | Path: Sector_054 -> Sector_007
+  Leg 31: Sector_007 -> Sector_004 | 3.43 km | Path: Sector_007 -> Sector_004
+  Leg 32: Sector_004 -> Sector_040 | 3.92 km | Path: Sector_004 -> Sector_040
+  Leg 33: Sector_040 -> Sector_059 | 9.28 km | Path: Sector_040 -> Sector_059
+  Leg 34: Sector_059 -> Sector_031 | 5.23 km | Path: Sector_059 -> Sector_031
+  Leg 35: Sector_031 -> Sector_061 | 4.08 km | Path: Sector_031 -> Sector_061
+  Leg 36: Sector_061 -> Sector_055 | 9.77 km | Path: Sector_061 -> Sector_031 -> Sector_055
+  Leg 37: Sector_055 -> Sector_013 | 6.26 km | Path: Sector_055 -> Sector_053 -> Sector_013
+  Leg 38: Sector_013 -> Sector_029 | 13.16 km | Path: Sector_013 -> Sector_018 -> Sector_029
+  Leg 39: Sector_029 -> Sector_002 | 12.63 km | Path: Sector_029 -> Sector_002
+  Leg 40: Sector_002 -> Central_Hub | 8.53 km | Path: Sector_002 -> Central_Hub
+
+Total Route Distance: 291.60 km
+
+--- Phase 4: Stage Execution Timings ---
+  Sorting (bottom_up_merge):   0.2555 ms
+  0/1 Knapsack DP          :   1.0010 ms
+  Dijkstra + TSP           :   2.2385 ms
+  Total End-to-End         :   3.5064 ms
+================================================================================

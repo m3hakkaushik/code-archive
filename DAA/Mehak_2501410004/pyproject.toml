@@ -1,0 +1,9 @@
+[project]
+name = "mehak-mini-courier-planner"
+version = "1.0.0"
+description = "DAA Capstone Assignment: Mini-Courier Planner - Mehak (2501410004)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

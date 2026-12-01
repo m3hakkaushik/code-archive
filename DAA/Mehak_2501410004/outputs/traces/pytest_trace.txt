@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/missaurat_/Projects/DAA/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/missaurat_/Projects/DAA/Mehak_2501410004
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 11 items
+
+tests/test_courier_app.py::test_prioritizer_sorting_methods[bottom_up_merge] PASSED [  9%]
+tests/test_courier_app.py::test_prioritizer_sorting_methods[median3_quick] PASSED [ 18%]
+tests/test_courier_app.py::test_prioritizer_sorting_methods[selection] PASSED [ 27%]
+tests/test_courier_app.py::test_prioritizer_sorting_methods[timsort] PASSED [ 36%]
+tests/test_courier_app.py::test_bottom_up_merge_sort_is_stable PASSED    [ 45%]
+tests/test_courier_app.py::test_knapsack_dp_beats_greedy_and_matches_bruteforce PASSED [ 54%]
+tests/test_courier_app.py::test_dijkstra_and_tsp_invariants PASSED       [ 63%]
+tests/test_courier_app.py::test_end_to_end_datasets[data/delhi_campus_small.json] PASSED [ 72%]
+tests/test_courier_app.py::test_end_to_end_datasets[data/ncr_regional_medium.json] PASSED [ 81%]
+tests/test_courier_app.py::test_end_to_end_datasets[data/metro_stress_large.json] PASSED [ 90%]
+tests/test_courier_app.py::test_synthetic_network_generation PASSED      [100%]
+
+============================== 11 passed in 0.01s ==============================

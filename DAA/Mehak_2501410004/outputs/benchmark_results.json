@@ -1,0 +1,284 @@
+{
+  "sorting": [
+    {
+      "n": 50,
+      "selection_ms": 0.0308,
+      "median3_quick_ms": 0.0182,
+      "bottom_up_merge_ms": 0.0199,
+      "timsort_ms": 0.0047
+    },
+    {
+      "n": 120,
+      "selection_ms": 0.1578,
+      "median3_quick_ms": 0.0558,
+      "bottom_up_merge_ms": 0.0527,
+      "timsort_ms": 0.0126
+    },
+    {
+      "n": 300,
+      "selection_ms": 0.9691,
+      "median3_quick_ms": 0.1436,
+      "bottom_up_merge_ms": 0.1594,
+      "timsort_ms": 0.0362
+    },
+    {
+      "n": 600,
+      "selection_ms": 3.9872,
+      "median3_quick_ms": 0.2852,
+      "bottom_up_merge_ms": 0.3536,
+      "timsort_ms": 0.0698
+    },
+    {
+      "n": 1200,
+      "selection_ms": 16.2211,
+      "median3_quick_ms": 0.6663,
+      "bottom_up_merge_ms": 0.8252,
+      "timsort_ms": 0.1575
+    },
+    {
+      "n": 2400,
+      "selection_ms": 65.7788,
+      "median3_quick_ms": 1.4249,
+      "bottom_up_merge_ms": 1.7976,
+      "timsort_ms": 0.3685
+    },
+    {
+      "n": 3600,
+      "selection_ms": 149.7364,
+      "median3_quick_ms": 2.2882,
+      "bottom_up_merge_ms": 2.8018,
+      "timsort_ms": 0.6394
+    }
+  ],
+  "knapsack": {
+    "vary_n": [
+      {
+        "n": 30,
+        "capacity": 180,
+        "dp_2d_ms": 0.1477,
+        "dp_1d_ms": 0.1213,
+        "dp_val": 2068,
+        "greedy_val": 2068
+      },
+      {
+        "n": 60,
+        "capacity": 180,
+        "dp_2d_ms": 0.2831,
+        "dp_1d_ms": 0.2271,
+        "dp_val": 3415,
+        "greedy_val": 3395
+      },
+      {
+        "n": 120,
+        "capacity": 180,
+        "dp_2d_ms": 0.5527,
+        "dp_1d_ms": 0.452,
+        "dp_val": 5590,
+        "greedy_val": 5563
+      },
+      {
+        "n": 240,
+        "capacity": 180,
+        "dp_2d_ms": 1.1455,
+        "dp_1d_ms": 0.9077,
+        "dp_val": 5801,
+        "greedy_val": 5801
+      },
+      {
+        "n": 420,
+        "capacity": 180,
+        "dp_2d_ms": 1.974,
+        "dp_1d_ms": 1.4518,
+        "dp_val": 7574,
+        "greedy_val": 7551
+      }
+    ],
+    "vary_w": [
+      {
+        "n": 110,
+        "capacity": 50,
+        "dp_2d_ms": 0.1491,
+        "dp_1d_ms": 0.1078
+      },
+      {
+        "n": 110,
+        "capacity": 120,
+        "dp_2d_ms": 0.3504,
+        "dp_1d_ms": 0.283
+      },
+      {
+        "n": 110,
+        "capacity": 250,
+        "dp_2d_ms": 0.7033,
+        "dp_1d_ms": 0.6123
+      },
+      {
+        "n": 110,
+        "capacity": 500,
+        "dp_2d_ms": 1.5951,
+        "dp_1d_ms": 1.493
+      },
+      {
+        "n": 110,
+        "capacity": 900,
+        "dp_2d_ms": 3.1725,
+        "dp_1d_ms": 2.8255
+      }
+    ]
+  },
+  "routing": {
+    "graph_scaling": [
+      {
+        "vertices": 12,
+        "edges": 11,
+        "stops": 11,
+        "dijkstra_ms": 0.0666,
+        "nn_tsp_ms": 0.0065,
+        "two_opt_ms": 0.0052
+      },
+      {
+        "vertices": 30,
+        "edges": 73,
+        "stops": 16,
+        "dijkstra_ms": 0.2292,
+        "nn_tsp_ms": 0.0095,
+        "two_opt_ms": 0.0199
+      },
+      {
+        "vertices": 60,
+        "edges": 300,
+        "stops": 16,
+        "dijkstra_ms": 0.5601,
+        "nn_tsp_ms": 0.0093,
+        "two_opt_ms": 0.0179
+      },
+      {
+        "vertices": 120,
+        "edges": 1213,
+        "stops": 16,
+        "dijkstra_ms": 1.6772,
+        "nn_tsp_ms": 0.0096,
+        "two_opt_ms": 0.0182
+      },
+      {
+        "vertices": 240,
+        "edges": 4875,
+        "stops": 16,
+        "dijkstra_ms": 5.4148,
+        "nn_tsp_ms": 0.0117,
+        "two_opt_ms": 0.022
+      },
+      {
+        "vertices": 360,
+        "edges": 10985,
+        "stops": 16,
+        "dijkstra_ms": 11.2706,
+        "nn_tsp_ms": 0.0104,
+        "two_opt_ms": 0.027
+      }
+    ],
+    "tsp_quality": [
+      {
+        "stops": 4,
+        "nn_km": 37.91,
+        "two_opt_km": 37.91,
+        "exact_km": 37.91,
+        "nn_ratio": 1.0,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0028,
+        "two_opt_ms": 0.0015,
+        "exact_ms": 0.0177
+      },
+      {
+        "stops": 6,
+        "nn_km": 45.18,
+        "two_opt_km": 45.18,
+        "exact_km": 45.18,
+        "nn_ratio": 1.0,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0032,
+        "two_opt_ms": 0.0019,
+        "exact_ms": 0.073
+      },
+      {
+        "stops": 8,
+        "nn_km": 53.77,
+        "two_opt_km": 53.77,
+        "exact_km": 53.77,
+        "nn_ratio": 1.0,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.004,
+        "two_opt_ms": 0.003,
+        "exact_ms": 0.4688
+      },
+      {
+        "stops": 10,
+        "nn_km": 67.48,
+        "two_opt_km": 67.48,
+        "exact_km": 65.85,
+        "nn_ratio": 1.0248,
+        "two_opt_ratio": 1.0248,
+        "nn_ms": 0.0051,
+        "two_opt_ms": 0.0039,
+        "exact_ms": 2.937
+      },
+      {
+        "stops": 12,
+        "nn_km": 80.89,
+        "two_opt_km": 80.89,
+        "exact_km": 79.69,
+        "nn_ratio": 1.0151,
+        "two_opt_ratio": 1.0151,
+        "nn_ms": 0.0073,
+        "two_opt_ms": 0.0057,
+        "exact_ms": 16.699
+      }
+    ]
+  },
+  "pipeline": [
+    {
+      "label": "Small\n(7L, 8S, W=18)",
+      "title": "South Delhi Campus Express (Small Traceable)",
+      "locations": 7,
+      "shipments": 8,
+      "capacity": 18,
+      "sorting_ms": 0.0043,
+      "knapsack_dp_ms": 0.0065,
+      "dijkstra_tsp_ms": 0.0179,
+      "total_ms": 0.0307
+    },
+    {
+      "label": "Medium\n(13L, 20S, W=50)",
+      "title": "Delhi-Noida Regional Corridor (Medium)",
+      "locations": 13,
+      "shipments": 20,
+      "capacity": 50,
+      "sorting_ms": 0.0136,
+      "knapsack_dp_ms": 0.0323,
+      "dijkstra_tsp_ms": 0.0652,
+      "total_ms": 0.112
+    },
+    {
+      "label": "Large\n(65L, 220S, W=160)",
+      "title": "Metro NCR Stress Network (65 Locations, 220 Shipments)",
+      "locations": 65,
+      "shipments": 220,
+      "capacity": 160,
+      "sorting_ms": 0.1035,
+      "knapsack_dp_ms": 0.9125,
+      "dijkstra_tsp_ms": 1.7378,
+      "total_ms": 2.7552
+    },
+    {
+      "label": "X-Large\n(160L, 550S, W=320)",
+      "title": "Synthetic_160L_550S",
+      "locations": 160,
+      "shipments": 550,
+      "capacity": 320,
+      "sorting_ms": 0.3279,
+      "knapsack_dp_ms": 4.8379,
+      "dijkstra_tsp_ms": 16.6662,
+      "total_ms": 21.8346
+    }
+  ]
+}
